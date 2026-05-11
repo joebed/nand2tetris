@@ -1,0 +1,441 @@
+// SP initialization
+@256
+D=A
+@SP
+M=D
+// LCL initialization
+@300
+D=A
+@LCL
+M=D
+// ARG initialization
+@400
+D=A
+@ARG
+M=D
+// THIS initialization
+@3000
+D=A
+@THIS
+M=D
+// THAT initialization
+@3010
+D=A
+@THAT
+M=D
+@START
+0;JMP
+(TRUE_TO_D)
+D=-1
+@JUMP_TO_PREVIOUS
+0;JMP
+(FALSE_TO_D)
+D=0
+(JUMP_TO_PREVIOUS)
+@R15
+A=M
+0;JMP
+(START)
+// push constant 17
+@17
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// push constant 17
+@17
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// eq
+@StackTest.COMP_0
+D=A
+@R15
+M=D
+@SP
+M=M-1
+A=M
+D=M
+@SP
+A=M-1
+D=M-D
+@TRUE_TO_D
+D;JEQ
+@FALSE_TO_D
+0;JMP
+(StackTest.COMP_0)
+@SP
+A=M-1
+M=D
+// push constant 17
+@17
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// push constant 16
+@16
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// eq
+@StackTest.COMP_1
+D=A
+@R15
+M=D
+@SP
+M=M-1
+A=M
+D=M
+@SP
+A=M-1
+D=M-D
+@TRUE_TO_D
+D;JEQ
+@FALSE_TO_D
+0;JMP
+(StackTest.COMP_1)
+@SP
+A=M-1
+M=D
+// push constant 16
+@16
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// push constant 17
+@17
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// eq
+@StackTest.COMP_2
+D=A
+@R15
+M=D
+@SP
+M=M-1
+A=M
+D=M
+@SP
+A=M-1
+D=M-D
+@TRUE_TO_D
+D;JEQ
+@FALSE_TO_D
+0;JMP
+(StackTest.COMP_2)
+@SP
+A=M-1
+M=D
+// push constant 892
+@892
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// push constant 891
+@891
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// lt
+@StackTest.COMP_3
+D=A
+@R15
+M=D
+@SP
+M=M-1
+A=M
+D=M
+@SP
+A=M-1
+D=M-D
+@TRUE_TO_D
+D;JLT
+@FALSE_TO_D
+0;JMP
+(StackTest.COMP_3)
+@SP
+A=M-1
+M=D
+// push constant 891
+@891
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// push constant 892
+@892
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// lt
+@StackTest.COMP_4
+D=A
+@R15
+M=D
+@SP
+M=M-1
+A=M
+D=M
+@SP
+A=M-1
+D=M-D
+@TRUE_TO_D
+D;JLT
+@FALSE_TO_D
+0;JMP
+(StackTest.COMP_4)
+@SP
+A=M-1
+M=D
+// push constant 891
+@891
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// push constant 891
+@891
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// lt
+@StackTest.COMP_5
+D=A
+@R15
+M=D
+@SP
+M=M-1
+A=M
+D=M
+@SP
+A=M-1
+D=M-D
+@TRUE_TO_D
+D;JLT
+@FALSE_TO_D
+0;JMP
+(StackTest.COMP_5)
+@SP
+A=M-1
+M=D
+// push constant 32767
+@32767
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// push constant 32766
+@32766
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// gt
+@StackTest.COMP_6
+D=A
+@R15
+M=D
+@SP
+M=M-1
+A=M
+D=M
+@SP
+A=M-1
+D=M-D
+@TRUE_TO_D
+D;JGT
+@FALSE_TO_D
+0;JMP
+(StackTest.COMP_6)
+@SP
+A=M-1
+M=D
+// push constant 32766
+@32766
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// push constant 32767
+@32767
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// gt
+@StackTest.COMP_7
+D=A
+@R15
+M=D
+@SP
+M=M-1
+A=M
+D=M
+@SP
+A=M-1
+D=M-D
+@TRUE_TO_D
+D;JGT
+@FALSE_TO_D
+0;JMP
+(StackTest.COMP_7)
+@SP
+A=M-1
+M=D
+// push constant 32766
+@32766
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// push constant 32766
+@32766
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// gt
+@StackTest.COMP_8
+D=A
+@R15
+M=D
+@SP
+M=M-1
+A=M
+D=M
+@SP
+A=M-1
+D=M-D
+@TRUE_TO_D
+D;JGT
+@FALSE_TO_D
+0;JMP
+(StackTest.COMP_8)
+@SP
+A=M-1
+M=D
+// push constant 57
+@57
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// push constant 31
+@31
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// push constant 53
+@53
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// add
+@SP
+M=M-1
+A=M
+D=M
+A=A-1
+M=D+M
+// push constant 112
+@112
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// sub
+@SP
+M=M-1
+A=M
+D=M
+A=A-1
+M=M-D
+// neg
+@SP
+A=M-1
+M=-M
+// and
+@SP
+M=M-1
+A=M
+D=M
+A=A-1
+M=D&M
+// push constant 82
+@82
+D=A
+@SP
+M=M+1
+@SP
+A=M-1
+M=D
+// or
+@SP
+M=M-1
+A=M
+D=M
+A=A-1
+M=D|M
+// not
+@SP
+A=M-1
+M=!M
+(END)
+@END
+0;JMP
